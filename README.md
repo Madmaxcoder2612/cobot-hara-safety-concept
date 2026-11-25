@@ -1,9 +1,9 @@
 # Cobot cell: hazard analysis and safety concept
 
 [![CI](https://github.com/Madmaxcoder2612/cobot-hara-safety-concept/actions/workflows/ci.yml/badge.svg)](https://github.com/Madmaxcoder2612/cobot-hara-safety-concept/actions/workflows/ci.yml)
-![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)
-![License: MIT](https://img.shields.io/badge/license-MIT-green)
-![Status: learning project](https://img.shields.io/badge/status-learning%20project-orange)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)](https://www.python.org/downloads/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![Status: learning project](https://img.shields.io/badge/status-learning%20project-orange)](#limitations)
 
 A worked example of the first half of the functional safety lifecycle for a collaborative robot arm that tends a CNC machine while an operator shares its workspace, with no fence.
 

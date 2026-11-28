@@ -65,6 +65,7 @@ Every number that the analysis depends on but that could not be measured is list
 | A-6 | 20 mm of sag on brake engagement cannot trap a hand in this layout |
 | A-7 | A 24 hour brake test interval matches the diagnostic coverage needed for PL d |
 | A-8 | The stop reaction time is 0.10 s and the braking deceleration is 6 m/s². Used in the [stopping distance model](06-stopping-distance.md). Both must come from the manufacturer's data and be confirmed by measurement |
+| A-9 | The simplified PFHd model in [08-pfhd-model.md](08-pfhd-model.md) uses a common cause fraction of 2 %, a mission time of 20 years, equal channels, a 100 year cap on MTTFd and no repair of undetected failures. None of this has been compared with SISTEMA or the standard yet |
 
 ## Open points
 

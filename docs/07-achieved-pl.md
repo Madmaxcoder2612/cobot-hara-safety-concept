@@ -54,7 +54,7 @@ The total is inside the PL d band (1e-7 to 1e-6), so the target is met. The marg
 ## Limitations
 
 - **PFHd is necessary, not sufficient.** A real PL d claim also needs the required category (here category 3), diagnostic coverage, common cause failure measures, and measures against systematic faults. This tool combines PFHd values. It does not check any of these.
-- **The PFHd of each subsystem has to come from somewhere.** In practice it is the manufacturer's data sheet value, or a calculation from MTTFd, DC and category (ISO 13849-1, Annex K). That calculation is not implemented here.
+- **The PFHd of each subsystem has to come from somewhere.** In practice it is the manufacturer's data sheet value, or a calculation from MTTFd, DC and category. [Where the PFHd comes from](08-pfhd-model.md) shows a simplified teaching model for that calculation. It is not the table in Annex K of ISO 13849-1 and it is not yet validated against SISTEMA.
 - **Values are assumed.** The example numbers are not measured and are not from a real product.
 - **Band limits from public summaries.** Check them against the purchased standard before any real use.
 - **Series only.** Redundant structures inside a subsystem are already reflected in the PFHd that the subsystem reports. Combining subsystems in parallel is not modelled.

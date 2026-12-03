@@ -201,7 +201,7 @@ The standards themselves are copyrighted and are not included here.
 1. Validate the PFHd model against the free SISTEMA tool: run 4 to 6 corner cases, add them to `data/sistema_reference.csv`, and document where the model deviates.
 2. FMEA and FTA of the Safe Torque Off function.
 3. Safety logic for the emergency stop and safely limited speed in IEC 61131-3 Structured Text.
-4. A Simulink or Stateflow model of the emergency stop and safe standstill logic.
+4. A Simulink or Stateflow model of the emergency stop and safe standstill logic. A first model, of the safely limited speed function (SF-03), is in [cobot-safe-speed-monitor](https://github.com/Madmaxcoder2612/cobot-safe-speed-monitor).
 
 ## License
 
